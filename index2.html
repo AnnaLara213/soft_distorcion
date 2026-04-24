@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Nome do Site</title>
+
+    <link rel="stylesheet" href="style.css" type="text/css" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Elsie+Swash+Caps:400,900"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="noise-wrapper">
+      <div class="noise"></div>
+    </div>
+
+    <!-- ▼ Estrutura geral do site ▼ -->
+    <div id="wrapper">
+      <!-- Botão de abrir menu e botão voltar -->
+      <div id="open">
+        <span id="open-icon"></span>
+        <span class="open-text">menu</span>
+      </div>
+
+      <div id="back">
+        <a href="javascript:history.back();">
+          <span class="back-text">voltar</span>
+        </a>
+      </div>
+
+      <!-- ▼ Cabeçalho ▼ -->
+      <header>
+        <div id="header-inner">
+          <!-- Nome do site -->
+          <h1 class="glitch" data-text="Soft Distortion">Soft Distortion</h1>
+
+          <p
+            class="glitch"
+            data-text="Aqui você pode escrever uma pequena descrição do site."
+          >
+            Aqui você pode escrever uma pequena descrição do site.
+          </p>
+        </div>
+      </header>
+      <!-- ▲ Cabeçalho ▲ -->
+
+      <!-- ▼ Conteúdo principal ▼ -->
+      <div id="contents" class="cf">
+        <!-- ▼ Coluna da direita ▼ -->
+        <div id="rightcolumn-wrap">
+          <div id="rightcolumn">
+            <article>
+              <!-- ▼ Conteúdo principal ▼ -->
+
+              <!-- welcome -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="welcome">welcome</span>
+                </div>
+
+                <div class="window-content">
+                  <p>
+                    Welcome to <b>softdistortion</b>. This is my little corner
+                    of the internet where I share art, web experiments, photos
+                    and development logs.
+                  </p>
+
+                  <p>
+                    I enjoy building small creative projects and documenting
+                    them here.
+                  </p>
+                </div>
+              </div>
+
+              <!-- now / status -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="now">now</span>
+                </div>
+
+                <div class="window-content">
+                  <ul>
+                    <li>🎮 working on a Godot escape-room game</li>
+                    <li>🎨 painting and studying colors</li>
+                    <li>💻 building this website</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- calendar -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="calendar"
+                    >calendar</span
+                  >
+                </div>
+
+                <div class="window-content">
+                  <p id="date"></p>
+                </div>
+              </div>
+
+              <!-- latest devlog -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="latest devlog"
+                    >latest devlog</span
+                  >
+                </div>
+
+                <div class="window-content">
+                  <ul>
+                    <li>
+                      <a href="#">devlog #1 – starting my godot project</a>
+                    </li>
+                    <li><a href="#">devlog #2 – puzzle system</a></li>
+                    <li><a href="#">devlog #3 – dialogue tests</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- latest art -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="latest art"
+                    >latest art</span
+                  >
+                </div>
+
+                <div class="window-content">
+                  <a href="art.html">
+                    <img src="image/art1.jpg" width="80" />
+                  </a>
+
+                  <a href="art.html">
+                    <img src="image/art2.jpg" width="80" />
+                  </a>
+
+                  <a href="art.html">
+                    <img src="image/art3.jpg" width="80" />
+                  </a>
+                </div>
+              </div>
+
+              <!-- guestbook -->
+
+              <div class="window">
+                <div class="window-header">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                  <span class="title glitch" data-text="leave a message"
+                    >leave a message</span
+                  >
+                </div>
+
+                <div class="window-content">
+                  <textarea
+                    rows="4"
+                    cols="30"
+                    placeholder="leave a message..."
+                  ></textarea>
+
+                  <br /><br />
+
+                  <button>send</button>
+                </div>
+              </div>
+
+              <!-- ▲ Conteúdo principal ▲ -->
+            </article>
+          </div>
+        </div>
+        <!-- ▲ Coluna da direita ▲ -->
+
+        <!-- ▼ Coluna da esquerda (menu) ▼ -->
+
+        <div id="side-bg"></div>
+
+        <div id="leftcolumn-wrap">
+          <div id="leftcolumn">
+            <!-- ▼ Menu ▼ -->
+
+            <h2>Menu</h2>
+
+            <div id="menu">
+              <nav>
+                <ul>
+                  <li>
+                    <ul>
+                      <li><a href="index2.html">Home</a></li>
+                      <li><a href="index2.html">About Me</a></li>
+                      <li><a href="sample02.html">Art</a></li>
+                      <li><a href="#">Projects</a></li>
+                      <li><a href="#">Devlog</a></li>
+                      <li><a href="#">Photos</a></li>
+                      <li><a href="#">Music</a></li>
+                      <li><a href="#">Shop</a></li>
+                    </ul>
+                  </li>
+
+                  <li>
+                    <span>Outros</span>
+
+                    <ul>
+                      <li><a href="link.html">Links</a></li>
+                      <li><a href="sample.html">Exemplo</a></li>
+                      <li><a href="sample02.html">Exemplo 2</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <!-- ▲ Menu ▲ -->
+
+            <h2>Atualizações</h2>
+
+            <!-- Área de texto para pequenas notas -->
+            <textarea rows="3" cols="20">
+20**/8/16 atualização
+</textarea
+            >
+
+            <h2>Links</h2>
+
+            Nome do site:<br />
+            Autor:<br />
+            URL:<br />
+
+            <img
+              src="image/banner200.gif"
+              alt="banner"
+              width="200"
+              height="40"
+            /><br />
+
+            <a href="#">Link de texto</a><br />
+            <a href="#">Link de texto</a><br />
+            <a href="#">Link de texto</a><br />
+
+            <dl>
+              <dt>20xx.04.01</dt>
+              <dd>Atualização</dd>
+
+              <dt>20xx.06.01</dt>
+              <dd>Atualização</dd>
+
+              <dt>20xx.10.20</dt>
+              <dd>Atualização</dd>
+            </dl>
+          </div>
+        </div>
+        <!-- ▲ Coluna da esquerda ▲ -->
+      </div>
+      <!-- ▲ Conteúdo principal ▲ -->
+
+      <!-- ▼ Rodapé ▼ -->
+
+      <footer>
+        <div id="fl">
+          <a href="http://foollovers.com" target="_blank"> designed </a>
+        </div>
+      </footer>
+
+      <!-- ▲ Rodapé ▲ -->
+    </div>
+    <!-- ▲ Estrutura geral ▲ -->
+
+    <!-- Botão voltar ao topo -->
+    <a href="#" id="pagetop">▲ topo</a>
+
+    <!-- Scripts -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+
+    <script src="js/jquery.scroll.js"></script>
+    <script src="js/jquery.toggle.js"></script>
+    <img
+      id="ghost"
+      src="image/ghost.gif"
+      style="
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 40px;
+        pointer-events: none;
+      "
+    />
+
+    <script>
+      const date = new Date();
+      document.getElementById("date").innerHTML = date.toLocaleDateString(
+        "pt-BR",
+        {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+        },
+      );
+    </script>
+    <script>
+      let ghost = document.getElementById("ghost");
+
+      let x = 0;
+      let y = 100;
+
+      function floatGhost() {
+        x += 0.5;
+        y = 100 + Math.sin(x / 40) * 20;
+
+        if (x > window.innerWidth) {
+          x = -40;
+        }
+
+        ghost.style.left = x + "px";
+        ghost.style.top = y + "px";
+
+        requestAnimationFrame(floatGhost);
+      }
+
+      floatGhost();
+    </script>
+
+    <script src="https://webneko.net/n20171213.js"></script>
+
+    <script>
+      NekoType = "ghost";
+    </script>
+
+    <script>
+      document.addEventListener("mousemove", function (e) {
+        let star = document.createElement("div");
+
+        star.innerHTML = "✦";
+
+        star.style.position = "fixed";
+        star.style.left = e.clientX + "px";
+        star.style.top = e.clientY + "px";
+        star.style.pointerEvents = "none";
+        star.style.color = "#888";
+        star.style.fontSize = "10px";
+
+        document.body.appendChild(star);
+
+        setTimeout(() => {
+          star.remove();
+        }, 500);
+      });
+    </script>
+    <script>
+      const canvas = document.getElementById("tv-noise");
+      const ctx = canvas.getContext("2d");
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      resizeCanvas();
+      window.addEventListener("resize", resizeCanvas);
+
+      function snow() {
+        let w = canvas.width;
+        let h = canvas.height;
+
+        let imageData = ctx.createImageData(w, h);
+        let buffer = new Uint32Array(imageData.data.buffer);
+
+        for (let i = 0; i < buffer.length; i++) {
+          buffer[i] = ((255 * Math.random()) | 0) << 24;
+        }
+
+        ctx.putImageData(imageData, 0, 0);
+
+        requestAnimationFrame(snow);
+      }
+
+      snow();
+    </script>
+  </body>
+</html>
